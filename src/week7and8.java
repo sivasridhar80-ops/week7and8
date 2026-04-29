@@ -1,34 +1,20 @@
 import java.util.Scanner;
 
 public class week7and8 {
-    
-    // Method to calculate Simple Interest
-    public static double calculateSimpleInterest(double principal, double rate, double time) {
-        return principal * rate * time / 100;
+
+    // Method to calculate the number of handshakes using the formula (n*(n-1))/2
+    public static int calculateHandshakes(int numberOfStudents) {
+        return (numberOfStudents * (numberOfStudents - 1)) / 2;
     }
-    
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter Principal: ");
-        double principal = sc.nextDouble();
-
-        System.out.print("Enter Rate of Interest: ");
-        double rate = sc.nextDouble();
-
-        System.out.print("Enter Time (in years): ");
-        double time = sc.nextDouble();
-
-        // Calculate Simple Interest
-        double simpleInterest = calculateSimpleInterest(principal, rate, time);
-
-        // Output the result
-        System.out.println("The Simple Interest is " + simpleInterest +
-                           " for Principal " + principal + 
-                           ", Rate of Interest " + rate + 
-                           " and Time " + time);
-
+        System.out.print("Enter number of students: ");
+        int numberOfStudents = sc.nextInt();
+        int handshakes = calculateHandshakes(numberOfStudents);
+        System.out.println("Maximum number of possible handshakes = " + handshakes);
         sc.close();
     }
 }
